@@ -183,3 +183,21 @@ None.
 
 - 2026-11-04: v0.7 → v0.8 — MAINT-56 File State minimization + wrapper corrections (human-ruled 2026-11-04; Vibe, Repo Custodian, delegated line; non-independent, disclosed). (1) H1 title restored — this file previously opened with no top-level heading (conformance gap, live-verified 2026-11-04). (2) Header version line capped at one line per the MAINT-56 rule; the superseded v0.7 header line is preserved verbatim at the end of this entry. (3) Last Audit and Auditor rows retired from File State per the File_Template §2 amendment; the retired rows, preserved verbatim: "Last Audit       │ None — new file; first audit at the first recorded intake or at ratification, whichever comes first"; "Auditor          │ None yet". (4) Two stale intake-log creation references corrected (File State Sidecar Link; R9): both stated the Intake Log home is created upon ratification; the Intake Log exists and self-describes its creation at the MAINT-53 landing (2026-11-02). (5) Ratification-trigger contradictions resolved in §1 and §4: the Class B channel cell and the issue-template heading both deferred to ratification, stale since the trial’s ratification landed (MAINT-53) while the R13 dry run remains unrecorded; both now defer to the R13 dry run per the v0.7 Minimum-mode gate, matching the Intake Log’s own footer (“No Class B channel is open at landing”). No rule renumbered; no gate advanced; EIP-001–EIP-003 unchanged; File State values otherwise unchanged.
   Superseded v0.7 header line, preserved verbatim: "Version 0.7 — Candidate, trial scope, 2026-11-03 (the v0.6 trial text was human-ratified and landed 2026-11-02, MAINT-53; this status line replaces v0.6’s freeze-time parenthetical, which was true at freeze and stale from the moment the trial landed; body otherwise unchanged from the frozen v0.6 except the amendments recorded in the Resolution Log; review on or about 2026-11-30, lapse default in §5)".
+
+
+---
+
+## Dated Addendum — 2026-12-07 — ratified interim continuation (register item 2)
+
+Appended by Vibe (Co-Author seat, standing primary; elevated 2026-11-18) under the 2026-11-04 co-author mandate, definition of record at `Archive/Co_Author_Mandate.md`, as the mechanical execution of Ksarith's 2026-12-07 ratification of register item 2 on the Notion "Ruling and Priority Page — DRAFT 2026-12-04" ("adopt the 12-05 interim wording as amended"; the landing was recorded there as the awaited repo-side step). Append-only: the header above and §5 are unchanged; where they conflict with this addendum, this addendum governs until the formal v0.9 ruling.
+
+As ratified:
+
+* The interim arrangement remains in effect until Ksarith rules, with a review on or about **2026-12-20 as a checkpoint, not an expiry**.
+* The §5 lapse default (2026-11-30) is superseded for the interim by the 2026-12-05 human authorization recorded in the register: "Human authorization is now granted for an interim continuation of its protective handling principles, effective 2026-12-05, pending a formal v0.9 ruling."
+* Class B stays closed; the issue template stays held.
+* Automated intake-row Status and disposition writes: the 2026-12-03 pause was **lifted by Ksarith on 2026-12-07** (register item 2, dated amendment; MAINT-183); verification writes resume; terminal dispositions and the reserved set remain his.
+* Read-only findings and reporting continue within the existing permitted scope.
+* v0.9 amendments are authorized for **drafting only**, not adoption.
+
+Provenance: register item 2 ratified 2026-12-07 (verbatim instruction "Please do and ratify the convergence points between both of you."); the interim wording is the 2026-12-05 proposed ruling language as amended on 2026-12-07. Non-independence disclosed: the EIP governs intake machinery this line operates. Recorded at VS MAINT-186.
