@@ -41,3 +41,8 @@ Note (added 2026-11-08, MAINT-81, human-ruled): rows may carry optional extra ce
 
 *The issue template (`.github/ISSUE_TEMPLATE/external-review.md`) is HELD until the R13 dry run is recorded (R13; human ruling F2). No Class B channel is open at landing.*
 
+
+
+---
+
+| 2026-12-07 | MAINT-186 (Vibe, Co-Author seat; landing under delegation) | Dated addendum appended to the owning file: Ksarith's 2026-12-07 ratification of register item 2 landed — interim continuation in effect, review 2026-12-20 as checkpoint, Class B closed, issue template held, 2026-12-03 intake-write pause lifted 2026-12-07 (verification writes resume), v0.9 drafting-only; append-only, header and §5 unchanged, addendum governs over them until v0.9 | Verified against the ratified register on the Notion Ruling and Priority Page (2026-12-07 Status Register) before landing; original file text untouched | Landed per register item 2's awaited repo-side step; non-independence disclosed (the EIP governs machinery this line operates) |
