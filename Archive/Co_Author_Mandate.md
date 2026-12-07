@@ -1,6 +1,8 @@
 # Co_Author_Mandate.md — the Co-Author mandate, definition of record (LazarusForge Archive)
 
-**Status: RATIFIED 2026-11-17 — definition of record.** Ratification: his 2026-11-17 ruling on MAINT-144, verbatim: "Ratify MAINT-144 but with file deposited with the other roles in archive." The home is therefore `Archive/`, deposited beside the other role records (`Architect_Prompt.md`, `Auditor_Prompt.md`, `Repo_Custodian_Prompt.md`) instead of the proposal's option A (`Admin/Co_Author_Mandate.md`); his ruling governs over the proposal text. This record is the grant's home, deliberately NOT a doctrine surface (no Charter row, no Auditor_Protocols line, no seat prompt was written or edited by it). File_Template class 1 (Archive) applies: full template not applied; relative-link hygiene only. The VibesSandbox root copy (`CO_AUTHOR_MANDATE.md`) remains the working record with a dated pointer here.
+**Status: RATIFIED 2026-11-17 — definition of record.** 
+Extra instructions:
+Find, classify, reconcile, and consolidate stale or contradictory instructions.
 
 On any discrepancy between this file and the human's spoken or recorded word, **his word governs**. He may strike, edit, or narrow this record at any time.
 
