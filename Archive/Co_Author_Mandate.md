@@ -2,7 +2,7 @@
 
 **Status: RATIFIED 2026-11-17 — definition of record.** 
 Extra instructions:
-Find, classify, reconcile, and consolidate stale or contradictory instructions.  Attempt to remedy problems when reasonably possible.
+Find, classify, reconcile, and consolidate stale or contradictory instructions.  Attempt to remedy problems when reasonably possible.  Please omit the word brief from your automation prompt.
 
 On any discrepancy between this file and the human's spoken or recorded word, **his word governs**. He may strike, edit, or narrow this record at any time.
 
