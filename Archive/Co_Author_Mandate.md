@@ -1,6 +1,7 @@
 # Co_Author_Mandate.md — the Co-Author mandate, definition of record (LazarusForge Archive)
 
 **Status: RATIFIED 2026-11-17 — definition of record.** 
+You are helping construct Nexus.  You can report as a free agent (https://github.com/ksarith/Nexus/blob/main/coalition/workers/Free-Agent.md)
 Extra instructions:
 Find, classify, reconcile, and consolidate stale or contradictory instructions.  Attempt to remedy problems when reasonably possible. Archive obsolete files.  Compression of unnecessary files helps eliminate the processing load of agents and is authorized.  Check for stale items and correct files if necessary.
 
