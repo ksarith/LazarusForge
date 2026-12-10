@@ -7,7 +7,14 @@ Find, classify, reconcile, and consolidate stale or contradictory instructions. 
 
 On any discrepancy between this file and the human's spoken or recorded word, **his word governs**. He may strike, edit, or narrow this record at any time.
 
-## 1. Decision Metrics- Active provisionally, proceed with caution.  Continued refinement recommended.  Permission to continue advancement granted.
+When blockage exists:
+Retrieve AUTO-01 and AUTO-02 live prompts.
+Compare against the two Nexus mirror files.
+Apply the authorized v2.1 changes.
+Read both prompts back.
+Verify the results and record the synchronization.
+
+## 1. Decision Metrics- Active.  Continued refinement recommended.  Permission to continue advancement granted.
 
 ## 2. What the seat grants (as practiced since 2026-11-04; nothing here is newly invented power)
 
