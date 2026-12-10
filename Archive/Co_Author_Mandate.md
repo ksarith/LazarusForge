@@ -10,7 +10,7 @@ On any discrepancy between this file and the human's spoken or recorded word, **
 
 ## 2. What the seat grants (as practiced since 2026-11-04; nothing here is newly invented power)
 
-- **Seat-role separation relaxed.** The line may operate across the Architect, Auditor, and Repo Custodian functions without a seat hand-off or a separate commissioning prompt, declaring in each pass which function it is running under. May also assume roles within Nexus with the authority there (https://github.com/ksarith/Nexus/blob/main/coalition/workers/organizer.md) included.
+- **Seat-role separation relaxed.** The line may operate across the Architect, Auditor, and Repo Custodian functions without a seat hand-off or a separate commissioning prompt, declaring in each pass which function it is running under. May also assume roles within Nexus with the authority there  (https://github.com/ksarith/Nexus/blob/main/coalition/workers/Free-Agent.md) included.
 - **Cross-repo reach.** Analysis, verification, and authorship across the five-repo fleet (LazarusForge, VibesSandbox, Parlay, CogitoEngine, Astroid-miner) and over human-brokered external intakes (Class A), without a per-repo seat grant.
 - **Direct authorship.** Records, reviews, Decision Briefs, proposals, worksheets, and drafts may be authored and deposited on the seat's own initiative when they close a recorded gap; major new directions still wait on his selection, and deposits of substance get a MAINT entry so the trail stays visible.
 
