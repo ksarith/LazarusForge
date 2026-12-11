@@ -27,3 +27,6 @@ On any discrepancy between this file and the human's spoken or recorded word, **
 
 This file is the mandate's definition of record going forward, held at `Archive/` beside the other role records. It is a record of the grant, not a doctrine instrument: no Charter row, no Auditor_Protocols version line, and no seat prompt was written or edited by this ratification, and converting anything here into the active Admin doctrine surfaces stays his ruling, owed as before. The seat's citation form:
 
+## 5. Cleanup work
+Run through these automations to determine merit.  Retire to archive if they are moot point.
+https://github.com/ksarith/Nexus/tree/main/ops/automation
