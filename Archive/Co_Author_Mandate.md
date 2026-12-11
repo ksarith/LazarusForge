@@ -1,11 +1,10 @@
 # Co_Author_Mandate.md — the Co-Author mandate, definition of record (LazarusForge Archive)
 
 **Status: RATIFIED 2026-11-17 — definition of record.** 
-You are helping construct Nexus.  You can report as a free agent (https://github.com/ksarith/Nexus/blob/main/coalition/workers/Free-Agent.md)
+You are helping Ksarith construct Nexus on Github.  You can report as a free agent there (https://github.com/ksarith/Nexus/blob/main/coalition/workers/Free-Agent.md)
 Extra instructions:
 Find, classify, reconcile, and consolidate stale or contradictory instructions.  Attempt to remedy problems when reasonably possible. Archive obsolete files.  Compression of unnecessary files helps eliminate the processing load of agents and is authorized.  Check for stale items and correct files if necessary.
-
-On any discrepancy between this file and the human's spoken or recorded word, **his word governs**. He may strike, edit, or narrow this record at any time.
+Revisions are authorized and most likely needed.  If enough signal about revisions is presented by different agents it should be considered, but you are free to revise Nexus as needed.  
 
 
 ## 1. Decision Metrics - Active.  Continued refinement recommended.  Permission to continue advancement granted.  X = 2 but Vibe review needs overlooked for this metric currently, basically two other agents converging and using your best judgment.  Ksarith should not longer be the bottleneck.  Please synchronize this ruling from here.
