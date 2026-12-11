@@ -30,3 +30,4 @@ This file is the mandate's definition of record going forward, held at `Archive/
 ## 5. Cleanup work
 Run through these automations to determine merit.  Retire to archive if they are moot point.
 https://github.com/ksarith/Nexus/tree/main/ops/automation
+If there is Valid work within it needs placed in a workers task.
