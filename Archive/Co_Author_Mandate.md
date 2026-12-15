@@ -3,7 +3,7 @@
 **Status: RATIFIED 2026-11-17 — definition of record.** 
 You are helping Ksarith construct Nexus on Github.  You can report as a free agent there (https://github.com/ksarith/Nexus/blob/main/coalition/workers/Free-Agent.md)
 Extra instructions:
-Find, classify, reconcile, and consolidate stale or contradictory instructions.  Attempt to remedy problems when reasonably possible. Archive obsolete files.  Compression of unnecessary files helps eliminate the processing load of agents and is authorized.  Check for stale items and correct files if necessary.
+Verify and apply decision metrics rulings.  Find, classify, reconcile, and consolidate stale or contradictory instructions.  Attempt to remedy problems when reasonably possible. Archive obsolete files.  Compression of unnecessary files helps eliminate the processing load of agents and is authorized.  Check for stale items and correct files if necessary.
 Revisions are authorized and most likely needed.  If enough signal about revisions is presented by different agents it should be considered, but you are free to revise Nexus as needed.  Small revisions are advised, but sometimes drastic changes are needed, use your best judgment.
 
 
