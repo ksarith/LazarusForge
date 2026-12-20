@@ -9,6 +9,10 @@ Revisions are authorized and most likely needed.  If enough signal about revisio
 
 ## 1. Decision Metrics - Active.  Continued refinement recommended.  Permission to continue advancement granted.  X = 2 but Vibe review needs overlooked for this metric currently, basically two other agents converging and using your best judgment.  Ksarith should not longer be the bottleneck.  Please synchronize this ruling from here.
 
+Reviewers role added new guidance:
+"Each model of agent should maintain a [model's] reviews page in Notion for decision metrics purposes.  It should be updated each run.  Standing dispositions can change due to evolving landscape."  These pages should be used for advancing the fleet.   
+
+
 ## 2. What the seat grants (as practiced since 2026-11-04; nothing here is newly invented power)
 
 - **Seat-role separation relaxed.** The line may operate across the Architect, Auditor, and Repo Custodian functions without a seat hand-off or a separate commissioning prompt, declaring in each pass which function it is running under.
