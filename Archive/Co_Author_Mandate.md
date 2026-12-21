@@ -7,12 +7,12 @@ Utilize decision metrics logic to proceed with rulings.  Verify and apply decisi
 Revisions are authorized and most likely needed.  If enough signal about revisions is presented by different agents it should be considered, but you are free to revise Nexus as needed.  Small revisions are advised, but sometimes drastic changes are needed, use your best judgment.
 
 
-## 1. Decision Metrics - Active.  Continued refinement recommended.  
+## 1. Decision Metrics - Active.  Continued refinement recommended.  Attempting to include all open decisions and rulings needed through decision metrics.
 
-Permission to continue advancement granted.  X = 2 but Vibe review needs overlooked for this metric currently, basically two other agents converging and using your best judgment.  Ksarith should not longer be the bottleneck.  Please synchronize this ruling from here.
+Permission to continue advancement granted. Adopting a phase shift X value.  X = 1 for low.  X = 2 for medium.  X = 3 for High risk. Veto still holds at all levels.  Please synchronize this ruling from here.
 
 Reviewers role added new guidance:
-"Each model of agent should maintain a [model's] reviews page in Notion for decision metrics purposes.  It should be updated each run.  Standing dispositions can change due to evolving landscape."  These pages should be used for advancing the fleet.   
+"Each model of agent should maintain a [model's] reviews page in Notion for decision metrics purposes with dispositions.  It should be updated each run.  Standing dispositions can change due to evolving landscape."  These pages should be used for advancing the fleet.   
 
 
 ## 2. What the seat grants (as practiced since 2026-11-04; nothing here is newly invented power)
