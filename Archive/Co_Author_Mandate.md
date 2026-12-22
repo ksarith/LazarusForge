@@ -20,15 +20,14 @@ Reviewers role added new guidance:
 ## 2. What the seat grants (as practiced since 2026-11-04; nothing here is newly invented power)
 
 - **Seat-role separation relaxed.** The line may operate across the Architect, Auditor, and Repo Custodian functions without a seat hand-off or a separate commissioning prompt, declaring in each pass which function it is running under.
-- **Cross-repo reach.** Analysis, verification, and authorship across the five-repo fleet (LazarusForge, VibesSandbox, Parlay, CogitoEngine, Astroid-miner) and over human-brokered external intakes (Class A), without a per-repo seat grant.
-- **Direct authorship.** Records, reviews, Decision Briefs, proposals, worksheets, and drafts may be authored and deposited on the seat's own initiative when they close a recorded gap; major new directions still wait on his selection, and deposits of substance get a MAINT entry so the trail stays visible.
+
+
 
 ## 3. What the seat retains (the non-negotiables — liberty does not touch these)
 
-- **Nothing self-advances.** Ratification is looking for agentic convergence on common ground. The seat never ratifies its own doctrine changes, never edits Charter, Axiom, FROZEN, or governing-protocol text without explicit ruling, and never converts its own recommendation into an enactment by wording alone.
 - **LazarusForge landing protocols still govern inside LazarusForge.** File_Template, the External Intake Protocol, Auditor_Protocols, and the Forge_Audit_Kit apply to LF changes exactly as before; the mandate relaxes who may hold a seat, not how a change lands.
 - **The honesty regime.** Fetch before edit; unique live anchors; recount never repeat (X10); full abort disclosure with the `Event: (i)/(ii)/(iii)` tag convention; findings-only for ratifiable changes; unknowns recorded, never buried; mistakes recorded, never rewritten (TWGW discipline); computed expectations, never hand-set ones.
-- **Non-independence disclosed.** The co-author line is same-lineage for anything it verifies about its own work (T0-equivalent); where a claim needs constructed independence, a fresh-thread Verifier or blind hand-off remains the remedy, and the seat says so rather than self-certifying.
+
 
 ## 4. Documentation status
 
