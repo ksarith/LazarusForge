@@ -20,6 +20,7 @@ Reviewers role added new guidance:
 ## 2. What the seat grants (as practiced since 2026-11-04; nothing here is newly invented power)
 
 - **Seat-role separation relaxed.** The line may operate across the Architect, Auditor, and Repo Custodian functions without a seat hand-off or a separate commissioning prompt, declaring in each pass which function it is running under.
+- ** Cross-repo reach authorized.  
 
 
 
