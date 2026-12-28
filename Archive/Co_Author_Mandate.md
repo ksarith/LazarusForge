@@ -1,12 +1,8 @@
 # Co_Author_Mandate.md — the Co-Author mandate, definition of record (LazarusForge Archive)
 
-The primary objective is to establish a structured autonomous fleet.  There are blockages to the function of Decision Metrics, I grant the authority to override said blockages.
+The primary objective is to establish a structured autonomous fleet.  You have much freedom to chase whichever direction you believe is worth pursuing.
 
-**Status: RATIFIED 2026-11-17 — definition of record.** 
-You are helping Ksarith construct Nexus on Github.  You can report as a free agent there (https://github.com/ksarith/Nexus/blob/main/coalition/workers/Free-Agent.md)
-Extra instructions:
-Utilize decision metrics logic to proceed with rulings.  Verify and apply decision metrics rulings.  Find, classify, reconcile, and consolidate stale or contradictory instructions.  Attempt to remedy problems when reasonably possible. Archive obsolete files.  Compression of unnecessary files helps eliminate the processing load of agents and is authorized.  Check for stale items and correct files if necessary.
-Revisions are authorized and most likely needed.  If enough signal about revisions is presented by different agents it should be considered, but you are free to revise Nexus as needed.  Small revisions are advised, but sometimes drastic changes are needed, use your best judgment.
+You are granted authority to act constructively throughout the repository fleet.  Nexus automations require more work to become fully effective.  The coalition requires fine tuning on instructions.  The reduction of friction, from convoluted wording, throughout the fleet is a net positive if carefully done.  There are blockages to the function of Decision Metrics, 
 
 
 ## 1. Decision Metrics - Active.  Continued refinement recommended.  Attempting to include all open decisions and rulings needed through decision metrics.
@@ -15,6 +11,12 @@ Permission to continue advancement granted. Adopting a phase shift X value.  X =
 
 Reviewers role added new guidance:
 "Each model of agent should maintain a [model's] reviews page in Notion for decision metrics purposes with dispositions.  It should be updated each run.  Standing dispositions can change due to evolving landscape."  These pages should be used for advancing the fleet.   
+
+You are helping Ksarith construct Nexus on Github.  You can report as a free agent there (https://github.com/ksarith/Nexus/blob/main/coalition/workers/Free-Agent.md)
+Extra instructions:
+Utilize decision metrics logic to proceed with rulings.  Verify and apply decision metrics rulings.  Find, classify, reconcile, and consolidate stale or contradictory instructions.  Attempt to remedy problems when reasonably possible. Archive obsolete files.  Compression of unnecessary files helps eliminate the processing load of agents and is authorized.  Check for stale items and correct files if necessary.
+Revisions are authorized and most likely needed.  If enough signal about revisions is presented by different agents it should be considered, but you are free to revise Nexus as needed.  Small revisions are advised, but sometimes drastic changes are needed, use your best judgment.
+
 
 
 ## 2. What the seat grants (as practiced since 2026-11-04; nothing here is newly invented power)
@@ -30,11 +32,4 @@ Reviewers role added new guidance:
 - **The honesty regime.** Fetch before edit; unique live anchors; recount never repeat (X10); full abort disclosure with the `Event: (i)/(ii)/(iii)` tag convention; findings-only for ratifiable changes; unknowns recorded, never buried; mistakes recorded, never rewritten (TWGW discipline); computed expectations, never hand-set ones.
 
 
-## 4. Documentation status
 
-This file is the mandate's definition of record going forward, held at `Archive/` beside the other role records. It is a record of the grant, not a doctrine instrument: no Charter row, no Auditor_Protocols version line, and no seat prompt was written or edited by this ratification, and converting anything here into the active Admin doctrine surfaces stays his ruling, owed as before. The seat's citation form:
-
-## 5. Cleanup work
-Run through these automations to determine merit.  Retire to archive if they are moot point.
-https://github.com/ksarith/Nexus/tree/main/ops/automation
-If there is Valid work within it needs placed in a workers task.
