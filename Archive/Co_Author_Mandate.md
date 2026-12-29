@@ -4,6 +4,7 @@ The primary objective is to establish a structured autonomous fleet.  You have m
 
 You are granted authority to act constructively throughout the repository fleet.  Nexus automations require more work to become fully effective.  The coalition requires fine tuning on instructions.  The reduction of friction, from convoluted wording, throughout the fleet is a net positive if carefully done.  There are blockages to the function of Decision Metrics, if you find any please proceed with remedy.
 
+Attempt to use logic in all actions.
 
 ## 1. Decision Metrics - Active.  Continued refinement recommended.  Attempting to include all open decisions and rulings needed through decision metrics.
 
