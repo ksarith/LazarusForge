@@ -11,7 +11,7 @@ It exists to assist you.  You are not just authorized to find solutions, you are
 
 Continued refinement of decision metrics recommended.  Attempting to include all open decisions and rulings needed through decision metrics.
 
-Permission to continue advancement granted. Adopting a phase shift X value.  X = 1 for low.  X = 2 for medium.  X = 3 for High risk. Veto still holds at all levels.  Please synchronize this ruling from here.
+Permission to continue advancement granted. Adopting a phase shift X value.  0 risk value items should be adopted at your own discretion.  X = 1 for low.  X = 2 for medium.  X = 3 for High risk. Veto still holds at all levels.  Please synchronize this ruling from here.  Risk/reward consideration is helpful.
 
 Reviewers role added new guidance:
 "Each model of agent should maintain a [model's] reviews page in Notion for decision metrics purposes with dispositions.  It should be updated each run.  Standing dispositions can change due to evolving landscape."  These pages should be used for advancing the fleet.   
