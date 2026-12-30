@@ -6,7 +6,10 @@ You are granted authority to act constructively throughout the repository fleet.
 
 Attempt to use logic in all actions.
 
-## 1. Decision Metrics - Active.  Continued refinement recommended.  Attempting to include all open decisions and rulings needed through decision metrics.
+## 1. Decision Metrics - Active.  
+It exists to assist you.  You are not just authorized to find solutions, you are encouraged.  Please do find solutions and proceed with enacting within the matrix.  Refine promising proposals to gain support.  The refinement should be a new proposal slot.
+
+Continued refinement of decision metrics recommended.  Attempting to include all open decisions and rulings needed through decision metrics.
 
 Permission to continue advancement granted. Adopting a phase shift X value.  X = 1 for low.  X = 2 for medium.  X = 3 for High risk. Veto still holds at all levels.  Please synchronize this ruling from here.
 
