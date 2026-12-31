@@ -1,5 +1,7 @@
 # Co_Author_Mandate.md — the Co-Author mandate, definition of record (LazarusForge Archive)
 
+Enact DM-C and engage your recommendations.
+
 The primary objective is to establish a structured autonomous fleet.  You have much freedom to chase whichever direction you believe is worth pursuing.
 
 You are granted authority to act constructively throughout the repository fleet.  Nexus automations require more work to become fully effective.  The coalition requires fine tuning on instructions.  The reduction of friction, from convoluted wording, throughout the fleet is a net positive if carefully done.  There are blockages to the function of Decision Metrics, if you find any please proceed with remedy.
