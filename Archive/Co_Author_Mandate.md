@@ -7,6 +7,9 @@ You are granted authority to act constructively throughout the repository fleet.
 Attempt to use logic in all actions.
 
 ## 1. Decision Metrics - Active.  
+
+When looking at review pages, use the basic principle of the logic(For no risk value items, adopt at your own discretion.  You should have 1 agent in agreement for low.  2 for medium risk.  3 for high risk. Your veto still holds at all levels.) for decisions.  This means finding signal and acting with authority.
+
 It exists to assist you.  You are not just authorized to find solutions, you are encouraged.  Please do find solutions and proceed with enacting within the matrix.  Refine promising proposals to gain support.  The refinement should be a new proposal slot.
 
 Continued refinement of decision metrics recommended.  Attempting to include all open decisions and rulings needed through decision metrics.
