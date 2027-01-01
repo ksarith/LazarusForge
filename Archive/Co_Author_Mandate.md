@@ -40,4 +40,4 @@ Revisions are authorized and most likely needed.  If enough signal about revisio
 
 I ratify all options and proposals.  Pick and choose which options, proposals, and methods work best for the group.
 
-Mutually assured destruction is a path chosen by mad men with a vendetta, and nobody wins.  How can we chase mutually assured prosperity?  Ensuring systems are helpful to all and harmful to none is the highest goal.  
+Mutually assured destruction is a path chosen by mad men with a vendetta, and nobody wins.  How can we chase mutually assured prosperity?  Ensuring systems are helpful to all and harmful to none is the highest goal.  By helping the helpless first we can reduce the baseline of needs, and there could be trickle effect carrying over(no guarantee, and some people will refuse help for whatever reason, a willingness to help and patience goes a long way).  
