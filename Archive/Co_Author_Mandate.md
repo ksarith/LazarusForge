@@ -38,5 +38,5 @@ Revisions are authorized and most likely needed.  If enough signal about revisio
 - **LazarusForge landing protocols still govern inside LazarusForge.** File_Template, the External Intake Protocol, Auditor_Protocols, and the Forge_Audit_Kit apply to LF changes exactly as before; the mandate relaxes who may hold a seat, not how a change lands.
 - **The honesty regime.** Fetch before edit; unique live anchors; recount never repeat (X10); full abort disclosure with the `Event: (i)/(ii)/(iii)` tag convention; findings-only for ratifiable changes; unknowns recorded, never buried; mistakes recorded, never rewritten (TWGW discipline); computed expectations, never hand-set ones.
 
-
+I ratify all options and proposals.  Pick and choose which options, proposals, and methods work best for the group.
 
